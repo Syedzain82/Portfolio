@@ -1,0 +1,441 @@
+
+
+<!-- File: index.html -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zain — Web Developer</title>
+  <link rel="stylesheet" href="./style.css">
+  <meta name="description" content="Professional portfolio of Zain — Web Developer & Digital Marketer">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <style>
+
+   
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold fs-3" href="index.html">Syed <span class="name">Zain Ali</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMain">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<header class="hero bg-light">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-6">
+        <h1 class="display-5 fw-bold">Hi, I’m Syed <span class="name">Zain Ali</span> — Web Developer</h1>
+        <p class="lead text-muted mb-4">I build responsive websites and simple web apps using HTML, Bootstrap, jQuery and minimal CSS. I also have experience in digital marketing and content production.</p>
+        <div class="d-flex gap-2">
+          <a href="projects.html" class="btn btn-primary btn-lg">See my work</a>
+          <a href="contact.html" class="btn btn-outline-secondary btn-lg">Get in touch</a>
+        </div>
+      </div>
+      <div class="col-lg-5 offset-lg-1 text-center">
+        <div class="card rounded-2xl border-0 shadow-sm p-3 card-hover">
+          <img src="./Images/Leader.jpg" class="img-fluid rounded-2xl" alt="Zain">
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- Services & Skills -->
+<section class="py-5">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4">
+        <div class="card p-3 border-0 card-hover">
+          <h5 class="mb-2">Web Development</h5>
+          <p class="text-muted small">Responsive websites, Bootstrap, jQuery, accessibility-minded markup.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="card p-3 border-0 card-hover">
+          <h5 class="mb-2">UI & Visuals</h5>
+          <p class="text-muted small">Designing clean landing pages, working with Figma exports, image optimization.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="card p-3 border-0 card-hover">
+          <h5 class="mb-2">Digital Marketing</h5>
+          <p class="text-muted small">SEO basics, social media post creation, campaign reporting (experience at Pro Visionaries).</p>
+        </div>
+      </div>
+    </div>
+
+    <hr class="my-5">
+
+    <div class="row">
+      <div class="col-lg-6">
+        <h4>Technical skills</h4>
+        <div class="mb-3">
+          <div class="d-flex justify-content-between"><small>HTML & CSS</small><small>90%</small></div>
+          <div class="skill-bar mb-3"><i style="width:90%;background:var(--brand);"></i></div>
+          <div class="d-flex justify-content-between"><small>Bootstrap & Responsive</small><small>92%</small></div>
+          <div class="skill-bar mb-3"><i style="width:92%;background:var(--brand);"></i></div>
+          <div class="d-flex justify-content-between"><small>jQuery & JS</small><small>50%</small></div>
+          <div class="skill-bar mb-3"><i style="width:50%;background:var(--brand);"></i></div>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <h4>Education & Experience</h4>
+        <p class="text-muted">Currently studying CPISM at Aptech. Worked on digital marketing projects at Pro Visionaries. Freelance web development for small businesses and content creators.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Project Modal -->
+<div class="modal fade" id="projectModal" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Project</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <p class="mb-0" id="projectDesc"></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Contact CTA -->
+<section class="py-5 bg-light">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-md-8">
+        <h4>Want to work together?</h4>
+        <p class="text-muted">I’m available for freelance and contract work. Tell me about your project.</p>
+      </div>
+      <div class="col-md-4 text-md-end">
+        <a href="contact.html" class="btn btn-primary">Contact me</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="py-4">
+  <div class="container d-flex justify-content-between align-items-center">
+    <small class="text-muted">© 2025 Zain. All rights reserved.</small>
+    <div>
+      <a href="#" class="me-3 text-muted">LinkedIn</a>
+      <a href="#" class="me-3 text-muted">GitHub</a>
+      <a href="#" class="text-muted">Twitter</a>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+// Inline JS for small interactions and simple animations
+$(function(){
+  // project modal population
+  $('#projectModal').on('show.bs.modal', function(e){
+    var trigger = $(e.relatedTarget);
+    var title = trigger.data('title');
+    var desc = trigger.data('desc');
+    $(this).find('.modal-title').text(title);
+    $(this).find('#projectDesc').text(desc);
+  });
+
+  // simple in-view reveal
+  function reveal(){
+    $('.fade-up').each(function(){
+      var top = $(this).offset().top - $(window).scrollTop();
+      if(top < $(window).height() - 60) $(this).addClass('in-view');
+    });
+  }
+  reveal();
+  $(window).on('scroll resize', reveal);
+
+  // set active link
+  var path = window.location.pathname.split('/').pop();
+  if(!path) path = 'index.html';
+  $('.nav-link').each(function(){ if($(this).attr('href')===path) $(this).addClass('active'); });
+});
+</script>
+</body>
+</html>
+
+
+<!-- File: about.html -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About — Zain</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <style>
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial}
+    .lead{color:#495057}
+  </style>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">Syed <span class="name">Zain Ali</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain"> <span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="navMain">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section class="py-5">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4 text-center">
+        <img src="./Images/Leader.jpg" class="img-fluid rounded-2xl shadow-sm" alt="Zain">
+      </div>
+      <div class="col-lg-8">
+        <h2>About me</h2>
+        <p class="lead">I’m a web developer with hands-on experience building responsive, accessible websites. I study CPISM at Aptech and have taken on digital marketing projects at Pro Visionaries. I focus on clean code, fast performance and practical design.</p>
+
+        <h5 class="mt-4">Experience</h5>
+        <ul>
+          <li>Freelance web development — responsive sites and small web apps</li>
+          <li>Digital marketing — content creation and basic SEO (Pro Visionaries)</li>
+          <li>Education — CPISM diploma (Aptech)</li>
+        </ul>
+
+        <h5 class="mt-4">Tools</h5>
+        <p class="text-muted">HTML, Bootstrap, jQuery, Css, Git, Figma, basic SEO tools, Google Analytics (basic)</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="py-4 bg-light">
+  <div class="container d-flex justify-content-between">
+    <small class="text-muted">© 2025 Syed <span class="name">Zain Ali</span></small>
+    <div><a href="https://www.instagram.com/syed_zain84/" class="me-3 text-muted">LinkedIn</a><a href="https://github.com/Syedzain82" class="text-muted" target="_blank">GitHub</a></div>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+
+<!-- File: projects.html -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects — Zain</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <style>.project-thumb{height:240px;object-fit:cover;border-radius:.5rem}.card-hover{transition:transform .2s ease}.card-hover:hover{transform:translateY(-6px)}body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial}</style>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">Zain</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain"> <span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="navMain">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link active" href="projects.html">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section class="py-5">
+  <div class="container">
+    <h2 class="mb-4">All Projects</h2>
+    <div class="row g-4">
+      <!-- Repeatable project card - replace with your projects -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card border-0 card-hover h-100">
+          <img src="./Images/project.jpg" class="project-thumb" alt="Project A">
+          <div class="card-body">
+            <h5>Project A</h5>
+            <p class="text-muted small">Brief description. Tools used: Bootstrap, jQuery.</p>
+            <div class="d-flex gap-2 mt-2">
+              <a class="btn btn-sm btn-outline-primary" href="https://picnicgames-iota.vercel.app/">Live</a>
+              <a class="btn btn-sm btn-outline-secondary" href="https://github.com/Syedzain82/PicnicGames">Repo</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="card border-0 card-hover h-100">
+          <img src="https://via.placeholder.com/800x600.png?text=Project+B" class="project-thumb" alt="Project B">
+          <div class="card-body">
+            <h5>Project B</h5>
+            <p class="text-muted small">Brief description. Tools used: HTML, CSS, Bootstrap.</p>
+            <div class="d-flex gap-2 mt-2">
+              <a class="btn btn-sm btn-outline-primary" href="#">Live</a>
+              <a class="btn btn-sm btn-outline-secondary" href="#">Repo</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Add more cards as needed -->
+    </div>
+  </div>
+</section>
+
+<footer class="py-4 bg-light">
+  <div class="container d-flex justify-content-between">
+    <small class="text-muted">© 2025 Zain</small>
+    <div><a href="#" class="me-3 text-muted">LinkedIn</a><a href="#" class="text-muted">GitHub</a></div>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+
+<!-- File: contact.html -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — Zain</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <style>body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial}.form-note{font-size:.9rem;color:#6c757d}</style>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">Zain</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain"> <span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="navMain">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+        <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section class="py-5">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-7">
+        <h2>Contact me</h2>
+        <p class="form-note">Fill the form below or email me at <a href="mailto:you@example.com">you@example.com</a></p>
+
+        <form id="contactForm" novalidate>
+          <div class="mb-3">
+            <label class="form-label">Full name</label>
+            <input type="text" class="form-control" id="name" required minlength="2">
+            <div class="invalid-feedback">Please enter your name (2+ characters).</div>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Email</label>
+            <input type="email" class="form-control" id="email" required>
+            <div class="invalid-feedback">Please enter a valid email.</div>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Subject</label>
+            <input type="text" class="form-control" id="subject" required>
+            <div class="invalid-feedback">Please enter a subject.</div>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Message</label>
+            <textarea class="form-control" id="message" rows="5" required minlength="10"></textarea>
+            <div class="invalid-feedback">Message must be at least 10 characters.</div>
+          </div>
+          <button type="submit" class="btn btn-primary">Send message</button>
+        </form>
+
+        <div id="formAlert" class="alert mt-3 d-none" role="alert"></div>
+      </div>
+
+      <div class="col-lg-5">
+        <div class="card border-0 shadow-sm p-3">
+          <h5>Contact info</h5>
+          <p class="mb-1">Email: <a href="mailto:you@example.com">you@example.com</a></p>
+          <p class="mb-1">Location: Pakistan</p>
+          <p class="mb-0">Availability: Freelance / Contract</p>
+        </div>
+
+        <div class="mt-4">
+          <h6>Quick links</h6>
+          <ul class="list-unstyled">
+            <li><a href="#">LinkedIn</a></li>
+            <li><a href="#">GitHub</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="py-4 bg-light">
+  <div class="container d-flex justify-content-between">
+    <small class="text-muted">© 2025 Zain</small>
+    <div><a href="#" class="me-3 text-muted">LinkedIn</a><a href="#" class="text-muted">GitHub</a></div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+$(function(){
+  // Client-side validation + fake submit (replace with real endpoint later)
+  $('#contactForm').on('submit', function(e){
+    e.preventDefault();
+    var form = this;
+    if(!form.checkValidity()){
+      $(form).addClass('was-validated');
+      return;
+    }
+    // Simple email regex check
+    var email = $('#email').val();
+    var emailRe = /^\S+@\S+\.\S+$/;
+    if(!emailRe.test(email)){
+      $('#email').addClass('is-invalid');
+      return;
+    }
+
+    // show success (here we simulate send)
+    $('#formAlert').removeClass('d-none alert-danger').addClass('alert-success').text('Thanks — your message has been sent. I will reply within 48 hours.');
+    form.reset();
+    $(form).removeClass('was-validated');
+  });
+});
+</script>
+</body>
+</html>
+
+
+<!-- end of files -->
